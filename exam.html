@@ -947,8 +947,7 @@ body { margin: 0; background: #f0e8da; }
 
     function answersNote() {
         if (state.info && state.info.answers_visible) return '';
-        var when = state.info ? ' — ' + dateText(state.info.closes_at) : '';
-        return '<p class="ex-note">الإجابات الصح والشرح هيظهروا للكل بعد ما الامتحان يقفل' + when + '.</p>';
+        return '<p class="ex-note">الإجابات الصح والشرح هيظهروا بعد ما المستر يقفل الامتحان.</p>';
     }
 
     function alreadyHtml() {
@@ -1008,7 +1007,7 @@ body { margin: 0; background: #f0e8da; }
             '<section class="ex-card ex-lesson">' +
                 '<div class="ex-chips">' +
                     '<span class="ex-chip">' + icon('exam', 'ex-icon-sm') + 'امتحان الوحدة</span>' +
-                    '<span class="ex-chip">' + icon('list', 'ex-icon-sm') + ar(TOTAL) + ' سؤال</span>' +
+                    '<span class="ex-chip">' + icon('list', 'ex-icon-sm') + ar(TOTAL) + ' أسئلة</span>' +
                     '<span class="ex-chip">' + icon('clock', 'ex-icon-sm') + ar(TIME_LIMIT / 60) + ' دقيقة</span>' +
                 '</div>' +
                 '<h2 class="ex-lesson-title">' + LESSON_TITLE + '</h2>' +
