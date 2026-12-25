@@ -125,7 +125,7 @@
         '<div class="card"><b>' + ar(top) + '</b><span>أعلى درجة</span></div>' +
       '</div>' +
       '<div class="panel">' +
-        '<div class="meta"><h2>النتايج</h2><div><small id="stamp">آخر تحديث ' + new Date().toLocaleTimeString('ar-EG', { hour: 'numeric', minute: '2-digit' }) + '</small> <button class="btn" id="refresh">حدّث</button></div></div>' +
+        '<div class="meta"><h2>النتايج</h2><div style="display:flex;align-items:center;gap:8px"><small id="stamp">آخر تحديث ' + new Date().toLocaleTimeString('ar-EG', { hour: 'numeric', minute: '2-digit' }) + '</small> <button class="btn" id="refresh">حدّث</button></div></div>' +
         (items.length
           ? '<table><thead><tr><th>#</th><th>الاسم</th><th>الموبايل</th><th>الدرجة</th><th>وقت التسليم</th></tr></thead><tbody>' + rows + '</tbody></table>'
           : '<div class="empty">لسه مفيش تسليم.</div>') +
